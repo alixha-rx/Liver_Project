@@ -2,7 +2,7 @@
 # STEP 16: Zone-specific differential expression with limma  -->  FIGURE 2b, 2d
 # =============================================================================
 #
-# By Nancy R. Zhang
+# By Nancy R. Zhang and Alisha D. Aristel
 #
 # The published differential expression analysis. Compares old against young
 # wildtype animals WITHIN each hepatic zone, separately for each sex.
