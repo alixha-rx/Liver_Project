@@ -2,7 +2,7 @@
 # STEP 17: DE summary tables, diagnostics and figure panels  -->  FIGURE 2c, 2d
 # =============================================================================
 #
-# By Nancy R. Zhang
+# By Nancy R. Zhang and Alisha D. Aristel
 #
 # Turns the six DE tables from step 16 into the four summary folders the paper
 # figures are assembled from, runs the p-value diagnostics that say whether the
